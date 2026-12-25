@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neat Seats</title>
+<meta name="claude:search" content="A website for Neat Seats, a mobile car interior detailing business in Pacific Palisades. It shows services, prices, how booking works and common questions, with a number to text.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#101c2c;--mute:#566272;--line:#e3e0d8;--navy:#0f2740;--gold:#e0b25a}
+@media (prefers-color-scheme:dark){:root{--bg:#0c131c;--card:#141f2c;--ink:#eef2f7;--mute:#a7b3c2;--line:#263647;--navy:#132f4d}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0 0 10px}h1{font-size:clamp(2.2rem,8vw,3.6rem);letter-spacing:-.02em}h2{font-size:1.7rem;margin-bottom:18px}
+section{padding:48px 0}
+.hero{background:var(--navy);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px}
+nav b{font-size:1.2rem}nav a{color:#fff;text-decoration:none;margin-left:14px}
+.btn{display:inline-block;background:var(--gold);color:#14202e;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 26px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.price{font-size:1.5rem;font-weight:800}.mute{color:var(--mute)}
+ul{padding-left:20px}details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
+footer{background:var(--navy);color:#fff;text-align:center;padding:36px 20px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<nav class="wrap"><b>Neat Seats</b><span><a href="#prices">Prices</a><a href="#book">Book</a></span></nav>
+<div class="wrap" style="padding-top:40px;padding-bottom:64px">
+<h1>Your car's interior,<br>cleaned in your driveway.</h1>
+<p>Mobile interior detailing in Pacific Palisades. All I need is an outdoor water spigot.</p>
+<p><a class="btn" href="#book">Book a detail</a></p>
+</div>
+</header>
+<main class="wrap">
+<section id="prices">
+<h2>Launch prices</h2>
+<div class="grid">
+<div class="card"><h3>Express Refresh</h3><div class="price">$65 <span class="mute">sedan</span></div><div class="price">$80 <span class="mute">SUV</span></div><ul><li>Trash removal</li><li>Vacuum and floor mats</li><li>Dash wipe-down</li><li>Inside glass</li></ul></div>
+<div class="card"><h3>Full Interior Detail</h3><div class="price">$119 <span class="mute">sedan</span></div><div class="price">$149 <span class="mute">SUV</span></div><ul><li>Everything in Express</li><li>Stain spot-treatment</li><li>Seat and leather/vinyl care</li><li>Doors, trim and door jambs</li></ul></div>
+<div class="card"><h3>Add-ons</h3><p>Pet hair: <b>+$25</b></p><p>Extra stain work: <b>+$20</b></p><p class="mute">Very dirty or third-row vehicles may cost more. We agree on the price before I start.</p></div>
+</div>
+</section>
+<section>
+<h2>How it works</h2>
+<div class="grid">
+<div class="card"><h3>1. Request</h3><p>Send your car, address and preferred time.</p></div>
+<div class="card"><h3>2. Confirm</h3><p>I text you to confirm the day and price.</p></div>
+<div class="card"><h3>3. Walk-around</h3><p>We check the car together before and after.</p></div>
+</div>
+</section>
+<section>
+<h2>Common questions</h2>
+<details><summary>Do I need to drive anywhere?</summary><p>No. I come to you.</p></details>
+<details><summary>Will every stain come out?</summary><p>Not always. I'll do my best and tell you what to expect.</p></details>
+<details><summary>What should I do before you arrive?</summary><p>Take out valuables and personal items.</p></details>
+</section>
+<section id="book">
+<div class="card" style="text-align:center">
+<h2>Ready for a cleaner car?</h2>
+<!-- BOOKING-BUTTON -->
+<p>Text <b>(310) 216-8472</b> with your car, address and preferred time.</p>
+</div>
+</section>
+</main>
+<footer><b>Neat Seats</b><br>Pacific Palisades, CA · (310) 216-8472</footer>
+</body>
+</html>
